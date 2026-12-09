@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T02:28:39.207298+00:00",
-  "forecast_init_time": "2026-12-08T02:28:39.207307+00:00",
+  "generated_at": "2026-12-09T00:34:08.780471+00:00",
+  "forecast_init_time": "2026-12-09T00:34:08.780482+00:00",
   "regions": [
     {
       "id": "canadian_rockies",
@@ -10,7 +10,7 @@
       "total_resorts": 6,
       "best_resort": {
         "name": "Revelstoke",
-        "expected_snow_cm": 46.1
+        "expected_snow_cm": 43.7
       },
       "resorts": [
         {
@@ -20,31 +20,31 @@
           "lon": -122.957,
           "elevation_m": 675,
           "snow_probability": 1.0,
-          "expected_snow_cm": 22.0,
+          "expected_snow_cm": 19.7,
           "snow_range_cm": [
-            9.6,
-            32.5
+            10.7,
+            27.9
           ],
           "daily_forecast": [
             {
               "date": "2026-12-08",
-              "prob": 0.04,
+              "prob": 0.0,
               "cm": 0.0
             },
             {
               "date": "2026-12-09",
-              "prob": 0.82,
-              "cm": 2.8
+              "prob": 0.94,
+              "cm": 3.7
             },
             {
               "date": "2026-12-10",
-              "prob": 0.1,
+              "prob": 0.08,
               "cm": 0.1
             },
             {
               "date": "2026-12-11",
-              "prob": 0.22,
-              "cm": 0.3
+              "prob": 0.25,
+              "cm": 0.4
             },
             {
               "date": "2026-12-12",
@@ -53,13 +53,13 @@
             },
             {
               "date": "2026-12-13",
-              "prob": 0.96,
-              "cm": 10.3
+              "prob": 0.94,
+              "cm": 9.5
             },
             {
               "date": "2026-12-14",
-              "prob": 0.88,
-              "cm": 8.2
+              "prob": 0.76,
+              "cm": 5.8
             }
           ]
         },
@@ -70,46 +70,46 @@
           "lon": -116.177,
           "elevation_m": 1646,
           "snow_probability": 1.0,
-          "expected_snow_cm": 16.5,
+          "expected_snow_cm": 15.3,
           "snow_range_cm": [
-            10.2,
-            22.6
+            8.3,
+            22.7
           ],
           "daily_forecast": [
             {
               "date": "2026-12-08",
-              "prob": 0.96,
-              "cm": 4.6
+              "prob": 0.98,
+              "cm": 5.0
             },
             {
               "date": "2026-12-09",
-              "prob": 0.51,
-              "cm": 1.1
+              "prob": 0.31,
+              "cm": 0.5
             },
             {
               "date": "2026-12-10",
-              "prob": 0.55,
-              "cm": 2.9
+              "prob": 0.27,
+              "cm": 0.6
             },
             {
               "date": "2026-12-11",
-              "prob": 0.98,
-              "cm": 6.4
+              "prob": 1.0,
+              "cm": 8.5
             },
             {
               "date": "2026-12-12",
-              "prob": 0.0,
+              "prob": 0.02,
               "cm": 0.0
             },
             {
               "date": "2026-12-13",
-              "prob": 0.08,
-              "cm": 0.2
+              "prob": 0.18,
+              "cm": 0.4
             },
             {
               "date": "2026-12-14",
-              "prob": 0.27,
-              "cm": 1.2
+              "prob": 0.06,
+              "cm": 0.3
             }
           ]
         },
@@ -120,46 +120,46 @@
           "lon": -115.763,
           "elevation_m": 1660,
           "snow_probability": 1.0,
-          "expected_snow_cm": 14.4,
+          "expected_snow_cm": 13.2,
           "snow_range_cm": [
-            6.2,
-            21.6
+            9.5,
+            18.1
           ],
           "daily_forecast": [
             {
               "date": "2026-12-08",
-              "prob": 0.75,
-              "cm": 2.5
+              "prob": 0.9,
+              "cm": 3.2
             },
             {
               "date": "2026-12-09",
-              "prob": 0.65,
-              "cm": 1.5
+              "prob": 0.51,
+              "cm": 0.8
             },
             {
               "date": "2026-12-10",
-              "prob": 0.59,
-              "cm": 2.9
+              "prob": 0.37,
+              "cm": 0.7
             },
             {
               "date": "2026-12-11",
               "prob": 1.0,
-              "cm": 6.7
+              "cm": 8.2
             },
             {
               "date": "2026-12-12",
-              "prob": 0.0,
-              "cm": 0.0
+              "prob": 0.02,
+              "cm": 0.1
             },
             {
               "date": "2026-12-13",
-              "prob": 0.02,
-              "cm": 0.0
+              "prob": 0.04,
+              "cm": 0.1
             },
             {
               "date": "2026-12-14",
-              "prob": 0.22,
-              "cm": 0.8
+              "prob": 0.08,
+              "cm": 0.2
             }
           ]
         },
@@ -170,46 +170,46 @@
           "lon": -118.167,
           "elevation_m": 512,
           "snow_probability": 1.0,
-          "expected_snow_cm": 46.1,
+          "expected_snow_cm": 43.7,
           "snow_range_cm": [
-            32.0,
-            65.4
+            31.4,
+            55.3
           ],
           "daily_forecast": [
             {
               "date": "2026-12-08",
-              "prob": 0.98,
-              "cm": 9.0
+              "prob": 1.0,
+              "cm": 10.8
             },
             {
               "date": "2026-12-09",
               "prob": 1.0,
-              "cm": 9.1
+              "cm": 10.1
             },
             {
               "date": "2026-12-10",
-              "prob": 0.98,
-              "cm": 10.0
+              "prob": 0.94,
+              "cm": 5.8
             },
             {
               "date": "2026-12-11",
               "prob": 1.0,
-              "cm": 7.1
+              "cm": 8.8
             },
             {
               "date": "2026-12-12",
-              "prob": 0.24,
-              "cm": 0.4
+              "prob": 0.18,
+              "cm": 0.5
             },
             {
               "date": "2026-12-13",
-              "prob": 0.76,
-              "cm": 4.5
+              "prob": 0.88,
+              "cm": 5.1
             },
             {
               "date": "2026-12-14",
-              "prob": 0.78,
-              "cm": 6.0
+              "prob": 0.37,
+              "cm": 2.4
             }
           ]
         },
@@ -220,46 +220,46 @@
           "lon": -117.048,
           "elevation_m": 1190,
           "snow_probability": 1.0,
-          "expected_snow_cm": 23.0,
+          "expected_snow_cm": 19.0,
           "snow_range_cm": [
-            11.5,
-            38.1
+            10.5,
+            28.5
           ],
           "daily_forecast": [
             {
               "date": "2026-12-08",
-              "prob": 0.88,
-              "cm": 4.5
+              "prob": 0.98,
+              "cm": 5.1
             },
             {
               "date": "2026-12-09",
-              "prob": 0.65,
-              "cm": 1.7
+              "prob": 0.82,
+              "cm": 2.0
             },
             {
               "date": "2026-12-10",
-              "prob": 0.92,
-              "cm": 9.3
+              "prob": 0.78,
+              "cm": 4.3
             },
             {
               "date": "2026-12-11",
-              "prob": 0.96,
-              "cm": 4.9
+              "prob": 1.0,
+              "cm": 6.0
             },
             {
               "date": "2026-12-12",
-              "prob": 0.0,
+              "prob": 0.02,
               "cm": 0.0
             },
             {
               "date": "2026-12-13",
-              "prob": 0.12,
-              "cm": 0.5
+              "prob": 0.27,
+              "cm": 0.8
             },
             {
               "date": "2026-12-14",
-              "prob": 0.37,
-              "cm": 2.2
+              "prob": 0.18,
+              "cm": 0.8
             }
           ]
         },
@@ -270,46 +270,46 @@
           "lon": -115.087,
           "elevation_m": 1068,
           "snow_probability": 1.0,
-          "expected_snow_cm": 21.5,
+          "expected_snow_cm": 23.7,
           "snow_range_cm": [
-            11.3,
-            34.6
+            16.5,
+            32.3
           ],
           "daily_forecast": [
             {
               "date": "2026-12-08",
-              "prob": 0.92,
-              "cm": 3.5
+              "prob": 1.0,
+              "cm": 6.6
             },
             {
               "date": "2026-12-09",
-              "prob": 0.86,
-              "cm": 4.0
+              "prob": 1.0,
+              "cm": 4.7
             },
             {
               "date": "2026-12-10",
-              "prob": 0.41,
-              "cm": 1.8
+              "prob": 0.14,
+              "cm": 0.2
             },
             {
               "date": "2026-12-11",
               "prob": 1.0,
-              "cm": 9.5
+              "cm": 8.4
             },
             {
               "date": "2026-12-12",
-              "prob": 0.37,
-              "cm": 0.8
+              "prob": 0.43,
+              "cm": 2.2
             },
             {
               "date": "2026-12-13",
-              "prob": 0.22,
-              "cm": 0.8
+              "prob": 0.35,
+              "cm": 0.9
             },
             {
               "date": "2026-12-14",
-              "prob": 0.33,
-              "cm": 1.2
+              "prob": 0.2,
+              "cm": 0.7
             }
           ]
         }
@@ -323,7 +323,7 @@
       "total_resorts": 6,
       "best_resort": {
         "name": "Stevens Pass",
-        "expected_snow_cm": 134.5
+        "expected_snow_cm": 115.6
       },
       "resorts": [
         {
@@ -333,46 +333,46 @@
           "lon": -121.688,
           "elevation_m": 1920,
           "snow_probability": 1.0,
-          "expected_snow_cm": 61.5,
+          "expected_snow_cm": 57.8,
           "snow_range_cm": [
-            41.6,
-            92.8
+            39.9,
+            76.6
           ],
           "daily_forecast": [
             {
               "date": "2026-12-08",
-              "prob": 0.73,
-              "cm": 1.6
+              "prob": 0.8,
+              "cm": 1.4
             },
             {
               "date": "2026-12-09",
-              "prob": 0.8,
-              "cm": 2.1
+              "prob": 0.9,
+              "cm": 3.0
             },
             {
               "date": "2026-12-10",
               "prob": 1.0,
-              "cm": 8.4
+              "cm": 8.0
             },
             {
               "date": "2026-12-11",
               "prob": 1.0,
-              "cm": 25.4
+              "cm": 26.1
             },
             {
               "date": "2026-12-12",
-              "prob": 0.57,
-              "cm": 1.8
+              "prob": 0.39,
+              "cm": 0.6
             },
             {
               "date": "2026-12-13",
-              "prob": 0.88,
-              "cm": 10.1
+              "prob": 0.94,
+              "cm": 10.0
             },
             {
               "date": "2026-12-14",
-              "prob": 0.9,
-              "cm": 12.1
+              "prob": 0.84,
+              "cm": 8.7
             }
           ]
         },
@@ -383,46 +383,46 @@
           "lon": -121.474,
           "elevation_m": 1341,
           "snow_probability": 1.0,
-          "expected_snow_cm": 86.2,
+          "expected_snow_cm": 76.3,
           "snow_range_cm": [
-            59.7,
-            123.9
+            61.0,
+            92.4
           ],
           "daily_forecast": [
             {
               "date": "2026-12-08",
               "prob": 1.0,
-              "cm": 22.1
+              "cm": 21.8
             },
             {
               "date": "2026-12-09",
               "prob": 1.0,
-              "cm": 16.2
+              "cm": 18.5
             },
             {
               "date": "2026-12-10",
               "prob": 1.0,
-              "cm": 16.2
+              "cm": 15.5
             },
             {
               "date": "2026-12-11",
               "prob": 1.0,
-              "cm": 5.6
+              "cm": 4.6
             },
             {
               "date": "2026-12-12",
-              "prob": 0.06,
-              "cm": 0.1
+              "prob": 0.18,
+              "cm": 0.3
             },
             {
               "date": "2026-12-13",
-              "prob": 0.88,
-              "cm": 10.5
+              "prob": 0.94,
+              "cm": 7.7
             },
             {
               "date": "2026-12-14",
-              "prob": 0.82,
-              "cm": 15.5
+              "prob": 0.65,
+              "cm": 7.9
             }
           ]
         },
@@ -433,46 +433,46 @@
           "lon": -121.089,
           "elevation_m": 1238,
           "snow_probability": 1.0,
-          "expected_snow_cm": 134.5,
+          "expected_snow_cm": 115.6,
           "snow_range_cm": [
-            100.1,
-            164.7
+            97.9,
+            134.6
           ],
           "daily_forecast": [
             {
               "date": "2026-12-08",
               "prob": 1.0,
-              "cm": 35.1
+              "cm": 33.4
             },
             {
               "date": "2026-12-09",
               "prob": 1.0,
-              "cm": 29.2
+              "cm": 28.3
             },
             {
               "date": "2026-12-10",
               "prob": 1.0,
-              "cm": 16.2
+              "cm": 14.7
             },
             {
               "date": "2026-12-11",
               "prob": 1.0,
-              "cm": 13.1
+              "cm": 9.9
             },
             {
               "date": "2026-12-12",
-              "prob": 0.49,
-              "cm": 1.1
+              "prob": 0.1,
+              "cm": 0.2
             },
             {
               "date": "2026-12-13",
-              "prob": 0.98,
-              "cm": 17.8
+              "prob": 1.0,
+              "cm": 16.6
             },
             {
               "date": "2026-12-14",
-              "prob": 0.94,
-              "cm": 21.9
+              "prob": 0.78,
+              "cm": 12.4
             }
           ]
         },
@@ -483,46 +483,46 @@
           "lon": -121.665,
           "elevation_m": 1524,
           "snow_probability": 1.0,
-          "expected_snow_cm": 95.7,
+          "expected_snow_cm": 95.5,
           "snow_range_cm": [
-            71.7,
-            121.8
+            73.1,
+            124.9
           ],
           "daily_forecast": [
             {
               "date": "2026-12-08",
               "prob": 1.0,
-              "cm": 12.0
+              "cm": 18.5
             },
             {
               "date": "2026-12-09",
               "prob": 1.0,
-              "cm": 9.8
+              "cm": 13.1
             },
             {
               "date": "2026-12-10",
               "prob": 1.0,
-              "cm": 12.0
+              "cm": 11.7
             },
             {
               "date": "2026-12-11",
               "prob": 1.0,
-              "cm": 28.6
+              "cm": 26.2
             },
             {
               "date": "2026-12-12",
-              "prob": 0.88,
-              "cm": 3.2
+              "prob": 0.78,
+              "cm": 2.1
             },
             {
               "date": "2026-12-13",
-              "prob": 0.96,
-              "cm": 12.8
+              "prob": 1.0,
+              "cm": 12.0
             },
             {
               "date": "2026-12-14",
-              "prob": 0.94,
-              "cm": 17.3
+              "prob": 0.76,
+              "cm": 11.8
             }
           ]
         },
@@ -533,46 +533,46 @@
           "lon": -149.098,
           "elevation_m": 76,
           "snow_probability": 1.0,
-          "expected_snow_cm": 21.3,
+          "expected_snow_cm": 19.6,
           "snow_range_cm": [
-            7.3,
-            36.3
+            7.5,
+            36.8
           ],
           "daily_forecast": [
             {
               "date": "2026-12-08",
-              "prob": 0.31,
-              "cm": 0.9
+              "prob": 0.49,
+              "cm": 1.0
             },
             {
               "date": "2026-12-09",
-              "prob": 0.69,
-              "cm": 2.4
+              "prob": 0.27,
+              "cm": 0.6
             },
             {
               "date": "2026-12-10",
-              "prob": 0.04,
+              "prob": 0.0,
               "cm": 0.0
             },
             {
               "date": "2026-12-11",
-              "prob": 0.41,
-              "cm": 1.7
+              "prob": 0.51,
+              "cm": 1.4
             },
             {
               "date": "2026-12-12",
               "prob": 0.98,
-              "cm": 9.2
+              "cm": 11.1
             },
             {
               "date": "2026-12-13",
-              "prob": 0.53,
-              "cm": 3.7
+              "prob": 0.49,
+              "cm": 1.8
             },
             {
               "date": "2026-12-14",
-              "prob": 0.47,
-              "cm": 3.4
+              "prob": 0.53,
+              "cm": 3.7
             }
           ]
         },
@@ -583,46 +583,46 @@
           "lon": -134.51,
           "elevation_m": 369,
           "snow_probability": 1.0,
-          "expected_snow_cm": 49.7,
+          "expected_snow_cm": 50.4,
           "snow_range_cm": [
-            25.6,
-            77.4
+            24.5,
+            75.9
           ],
           "daily_forecast": [
             {
               "date": "2026-12-08",
-              "prob": 0.84,
-              "cm": 5.1
+              "prob": 0.96,
+              "cm": 5.4
             },
             {
               "date": "2026-12-09",
-              "prob": 0.78,
-              "cm": 8.0
+              "prob": 0.94,
+              "cm": 8.9
             },
             {
               "date": "2026-12-10",
-              "prob": 0.88,
-              "cm": 7.8
+              "prob": 0.9,
+              "cm": 6.6
             },
             {
               "date": "2026-12-11",
-              "prob": 0.51,
-              "cm": 1.4
+              "prob": 0.27,
+              "cm": 0.4
             },
             {
               "date": "2026-12-12",
-              "prob": 0.73,
-              "cm": 5.1
+              "prob": 0.78,
+              "cm": 6.4
             },
             {
               "date": "2026-12-13",
-              "prob": 0.86,
-              "cm": 9.6
+              "prob": 0.96,
+              "cm": 12.6
             },
             {
               "date": "2026-12-14",
-              "prob": 0.76,
-              "cm": 12.8
+              "prob": 0.69,
+              "cm": 10.1
             }
           ]
         }
@@ -636,7 +636,7 @@
       "total_resorts": 14,
       "best_resort": {
         "name": "St. Anton",
-        "expected_snow_cm": 105.3
+        "expected_snow_cm": 122.5
       },
       "resorts": [
         {
@@ -646,359 +646,9 @@
           "lon": 6.869,
           "elevation_m": 1035,
           "snow_probability": 1.0,
-          "expected_snow_cm": 36.9,
+          "expected_snow_cm": 38.1,
           "snow_range_cm": [
-            22.6,
-            55.0
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.76,
-              "cm": 2.8
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 1.0,
-              "cm": 15.3
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 1.0,
-              "cm": 7.5
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.18,
-              "cm": 0.9
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.35,
-              "cm": 3.0
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.65,
-              "cm": 7.4
-            }
-          ]
-        },
-        {
-          "name": "Zermatt",
-          "country": "Switzerland",
-          "lat": 46.024,
-          "lon": 7.749,
-          "elevation_m": 1608,
-          "snow_probability": 1.0,
-          "expected_snow_cm": 49.1,
-          "snow_range_cm": [
-            33.0,
-            64.0
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.98,
-              "cm": 8.9
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 1.0,
-              "cm": 16.8
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 1.0,
-              "cm": 9.9
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.18,
-              "cm": 1.6
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.41,
-              "cm": 2.4
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.73,
-              "cm": 9.5
-            }
-          ]
-        },
-        {
-          "name": "St. Anton",
-          "country": "Austria",
-          "lat": 47.13,
-          "lon": 10.268,
-          "elevation_m": 1304,
-          "snow_probability": 1.0,
-          "expected_snow_cm": 105.3,
-          "snow_range_cm": [
-            77.3,
-            133.0
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 1.0,
-              "cm": 14.9
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 1.0,
-              "cm": 30.1
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 1.0,
-              "cm": 30.9
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.76,
-              "cm": 6.2
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.63,
-              "cm": 4.6
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.84,
-              "cm": 18.6
-            }
-          ]
-        },
-        {
-          "name": "Val d'Isere",
-          "country": "France",
-          "lat": 45.448,
-          "lon": 6.98,
-          "elevation_m": 1850,
-          "snow_probability": 1.0,
-          "expected_snow_cm": 24.4,
-          "snow_range_cm": [
-            12.5,
-            36.3
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.04,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 1.0,
-              "cm": 10.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.96,
-              "cm": 5.6
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.1,
-              "cm": 0.8
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.27,
-              "cm": 1.9
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.59,
-              "cm": 6.0
-            }
-          ]
-        },
-        {
-          "name": "Verbier",
-          "country": "Switzerland",
-          "lat": 46.096,
-          "lon": 7.228,
-          "elevation_m": 1500,
-          "snow_probability": 1.0,
-          "expected_snow_cm": 56.1,
-          "snow_range_cm": [
-            39.9,
-            72.8
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.98,
-              "cm": 8.5
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 1.0,
-              "cm": 20.5
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 1.0,
-              "cm": 12.2
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.24,
-              "cm": 1.7
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.37,
-              "cm": 3.2
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.73,
-              "cm": 10.0
-            }
-          ]
-        },
-        {
-          "name": "Kitzbuhel",
-          "country": "Austria",
-          "lat": 47.446,
-          "lon": 12.391,
-          "elevation_m": 762,
-          "snow_probability": 1.0,
-          "expected_snow_cm": 65.7,
-          "snow_range_cm": [
-            45.5,
-            80.5
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.02,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 1.0,
-              "cm": 12.2
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 1.0,
-              "cm": 10.3
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 1.0,
-              "cm": 14.0
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.88,
-              "cm": 10.1
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.71,
-              "cm": 5.2
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.86,
-              "cm": 13.8
-            }
-          ]
-        },
-        {
-          "name": "Lech",
-          "country": "Austria",
-          "lat": 47.21,
-          "lon": 10.142,
-          "elevation_m": 1450,
-          "snow_probability": 1.0,
-          "expected_snow_cm": 105.3,
-          "snow_range_cm": [
-            77.3,
-            133.0
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 1.0,
-              "cm": 14.9
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 1.0,
-              "cm": 30.1
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 1.0,
-              "cm": 30.9
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.76,
-              "cm": 6.2
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.63,
-              "cm": 4.6
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.84,
-              "cm": 18.6
-            }
-          ]
-        },
-        {
-          "name": "Courchevel",
-          "country": "France",
-          "lat": 45.415,
-          "lon": 6.634,
-          "elevation_m": 1850,
-          "snow_probability": 1.0,
-          "expected_snow_cm": 37.1,
-          "snow_range_cm": [
-            19.7,
+            23.7,
             53.8
           ],
           "daily_forecast": [
@@ -1009,33 +659,383 @@
             },
             {
               "date": "2026-12-09",
-              "prob": 0.24,
-              "cm": 0.5
+              "prob": 0.84,
+              "cm": 2.3
             },
             {
               "date": "2026-12-10",
               "prob": 1.0,
-              "cm": 15.5
+              "cm": 16.1
             },
             {
               "date": "2026-12-11",
               "prob": 1.0,
-              "cm": 9.8
+              "cm": 4.0
             },
             {
               "date": "2026-12-12",
-              "prob": 0.18,
-              "cm": 1.1
+              "prob": 0.08,
+              "cm": 0.3
             },
             {
               "date": "2026-12-13",
-              "prob": 0.31,
+              "prob": 0.59,
+              "cm": 4.4
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.76,
+              "cm": 11.0
+            }
+          ]
+        },
+        {
+          "name": "Zermatt",
+          "country": "Switzerland",
+          "lat": 46.024,
+          "lon": 7.749,
+          "elevation_m": 1608,
+          "snow_probability": 1.0,
+          "expected_snow_cm": 52.5,
+          "snow_range_cm": [
+            35.5,
+            71.3
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-08",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-09",
+              "prob": 1.0,
+              "cm": 8.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 1.0,
+              "cm": 16.9
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 1.0,
+              "cm": 8.2
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.27,
+              "cm": 0.5
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.61,
+              "cm": 3.8
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.82,
+              "cm": 15.2
+            }
+          ]
+        },
+        {
+          "name": "St. Anton",
+          "country": "Austria",
+          "lat": 47.13,
+          "lon": 10.268,
+          "elevation_m": 1304,
+          "snow_probability": 1.0,
+          "expected_snow_cm": 122.5,
+          "snow_range_cm": [
+            95.3,
+            138.6
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-08",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-09",
+              "prob": 1.0,
+              "cm": 14.2
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 1.0,
+              "cm": 34.9
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 1.0,
+              "cm": 34.2
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.69,
+              "cm": 2.6
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.9,
+              "cm": 9.7
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.98,
+              "cm": 27.0
+            }
+          ]
+        },
+        {
+          "name": "Val d'Isere",
+          "country": "France",
+          "lat": 45.448,
+          "lon": 6.98,
+          "elevation_m": 1850,
+          "snow_probability": 1.0,
+          "expected_snow_cm": 27.7,
+          "snow_range_cm": [
+            14.9,
+            42.7
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-08",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-09",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 1.0,
+              "cm": 11.2
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 1.0,
+              "cm": 5.1
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.06,
+              "cm": 0.2
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.49,
               "cm": 2.5
             },
             {
               "date": "2026-12-14",
-              "prob": 0.61,
-              "cm": 7.7
+              "prob": 0.71,
+              "cm": 8.7
+            }
+          ]
+        },
+        {
+          "name": "Verbier",
+          "country": "Switzerland",
+          "lat": 46.096,
+          "lon": 7.228,
+          "elevation_m": 1500,
+          "snow_probability": 1.0,
+          "expected_snow_cm": 54.9,
+          "snow_range_cm": [
+            38.8,
+            73.7
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-08",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-09",
+              "prob": 1.0,
+              "cm": 7.3
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 1.0,
+              "cm": 21.5
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 1.0,
+              "cm": 6.4
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.24,
+              "cm": 0.5
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.57,
+              "cm": 4.5
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.88,
+              "cm": 14.7
+            }
+          ]
+        },
+        {
+          "name": "Kitzbuhel",
+          "country": "Austria",
+          "lat": 47.446,
+          "lon": 12.391,
+          "elevation_m": 762,
+          "snow_probability": 1.0,
+          "expected_snow_cm": 69.4,
+          "snow_range_cm": [
+            47.7,
+            89.4
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-08",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-09",
+              "prob": 1.0,
+              "cm": 12.2
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 1.0,
+              "cm": 9.2
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 1.0,
+              "cm": 15.0
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.92,
+              "cm": 8.2
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.82,
+              "cm": 5.0
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.94,
+              "cm": 19.7
+            }
+          ]
+        },
+        {
+          "name": "Lech",
+          "country": "Austria",
+          "lat": 47.21,
+          "lon": 10.142,
+          "elevation_m": 1450,
+          "snow_probability": 1.0,
+          "expected_snow_cm": 122.5,
+          "snow_range_cm": [
+            95.3,
+            138.6
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-08",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-09",
+              "prob": 1.0,
+              "cm": 14.2
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 1.0,
+              "cm": 34.9
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 1.0,
+              "cm": 34.2
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.69,
+              "cm": 2.6
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.9,
+              "cm": 9.7
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.98,
+              "cm": 27.0
+            }
+          ]
+        },
+        {
+          "name": "Courchevel",
+          "country": "France",
+          "lat": 45.415,
+          "lon": 6.634,
+          "elevation_m": 1850,
+          "snow_probability": 1.0,
+          "expected_snow_cm": 39.5,
+          "snow_range_cm": [
+            23.6,
+            61.9
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-08",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-09",
+              "prob": 0.08,
+              "cm": 0.1
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 1.0,
+              "cm": 15.1
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 1.0,
+              "cm": 9.0
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.24,
+              "cm": 0.5
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.53,
+              "cm": 3.5
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.76,
+              "cm": 11.3
             }
           ]
         },
@@ -1046,10 +1046,10 @@
           "lon": 7.922,
           "elevation_m": 1274,
           "snow_probability": 1.0,
-          "expected_snow_cm": 77.7,
+          "expected_snow_cm": 82.6,
           "snow_range_cm": [
-            57.5,
-            97.2
+            59.6,
+            103.8
           ],
           "daily_forecast": [
             {
@@ -1060,32 +1060,32 @@
             {
               "date": "2026-12-09",
               "prob": 1.0,
-              "cm": 12.9
+              "cm": 11.6
             },
             {
               "date": "2026-12-10",
               "prob": 1.0,
-              "cm": 19.1
+              "cm": 19.9
             },
             {
               "date": "2026-12-11",
               "prob": 1.0,
-              "cm": 22.0
+              "cm": 21.4
             },
             {
               "date": "2026-12-12",
-              "prob": 0.69,
-              "cm": 5.2
+              "prob": 0.78,
+              "cm": 3.2
             },
             {
               "date": "2026-12-13",
-              "prob": 0.61,
-              "cm": 4.4
+              "prob": 0.78,
+              "cm": 7.0
             },
             {
               "date": "2026-12-14",
-              "prob": 0.82,
-              "cm": 14.2
+              "prob": 0.98,
+              "cm": 19.4
             }
           ]
         },
@@ -1096,10 +1096,10 @@
           "lon": 7.286,
           "elevation_m": 1050,
           "snow_probability": 1.0,
-          "expected_snow_cm": 46.2,
+          "expected_snow_cm": 46.6,
           "snow_range_cm": [
-            32.9,
-            59.1
+            34.0,
+            60.4
           ],
           "daily_forecast": [
             {
@@ -1110,32 +1110,32 @@
             {
               "date": "2026-12-09",
               "prob": 0.98,
-              "cm": 6.9
+              "cm": 6.2
             },
             {
               "date": "2026-12-10",
               "prob": 1.0,
-              "cm": 15.6
+              "cm": 17.1
             },
             {
               "date": "2026-12-11",
               "prob": 1.0,
-              "cm": 10.5
+              "cm": 6.7
             },
             {
               "date": "2026-12-12",
-              "prob": 0.24,
-              "cm": 1.4
+              "prob": 0.2,
+              "cm": 0.5
             },
             {
               "date": "2026-12-13",
-              "prob": 0.43,
-              "cm": 3.2
+              "prob": 0.63,
+              "cm": 4.6
             },
             {
               "date": "2026-12-14",
-              "prob": 0.76,
-              "cm": 8.7
+              "prob": 0.88,
+              "cm": 11.4
             }
           ]
         },
@@ -1146,10 +1146,10 @@
           "lon": 10.294,
           "elevation_m": 1377,
           "snow_probability": 1.0,
-          "expected_snow_cm": 83.4,
+          "expected_snow_cm": 88.9,
           "snow_range_cm": [
-            58.2,
-            109.0
+            68.9,
+            112.8
           ],
           "daily_forecast": [
             {
@@ -1160,32 +1160,32 @@
             {
               "date": "2026-12-09",
               "prob": 1.0,
-              "cm": 14.5
+              "cm": 12.6
             },
             {
               "date": "2026-12-10",
               "prob": 1.0,
-              "cm": 24.0
+              "cm": 26.4
             },
             {
               "date": "2026-12-11",
               "prob": 1.0,
-              "cm": 22.9
+              "cm": 21.6
             },
             {
               "date": "2026-12-12",
-              "prob": 0.71,
-              "cm": 4.6
+              "prob": 0.55,
+              "cm": 1.8
             },
             {
               "date": "2026-12-13",
-              "prob": 0.45,
-              "cm": 2.7
+              "prob": 0.84,
+              "cm": 5.5
             },
             {
               "date": "2026-12-14",
-              "prob": 0.75,
-              "cm": 14.6
+              "prob": 0.94,
+              "cm": 21.1
             }
           ]
         },
@@ -1196,10 +1196,10 @@
           "lon": 6.566,
           "elevation_m": 1450,
           "snow_probability": 1.0,
-          "expected_snow_cm": 34.7,
+          "expected_snow_cm": 34.4,
           "snow_range_cm": [
-            19.8,
-            56.5
+            18.2,
+            55.1
           ],
           "daily_forecast": [
             {
@@ -1209,33 +1209,33 @@
             },
             {
               "date": "2026-12-09",
-              "prob": 0.41,
-              "cm": 1.0
+              "prob": 0.14,
+              "cm": 0.3
             },
             {
               "date": "2026-12-10",
               "prob": 1.0,
-              "cm": 14.1
+              "cm": 14.4
             },
             {
               "date": "2026-12-11",
               "prob": 1.0,
-              "cm": 8.0
+              "cm": 5.6
             },
             {
               "date": "2026-12-12",
-              "prob": 0.1,
-              "cm": 0.8
+              "prob": 0.04,
+              "cm": 0.2
             },
             {
               "date": "2026-12-13",
-              "prob": 0.33,
-              "cm": 2.7
+              "prob": 0.49,
+              "cm": 3.8
             },
             {
               "date": "2026-12-14",
-              "prob": 0.59,
-              "cm": 8.1
+              "prob": 0.65,
+              "cm": 10.1
             }
           ]
         },
@@ -1246,16 +1246,16 @@
           "lon": 12.636,
           "elevation_m": 1003,
           "snow_probability": 1.0,
-          "expected_snow_cm": 91.5,
+          "expected_snow_cm": 101.5,
           "snow_range_cm": [
-            69.0,
-            113.2
+            78.9,
+            124.8
           ],
           "daily_forecast": [
             {
               "date": "2026-12-08",
-              "prob": 0.04,
-              "cm": 0.1
+              "prob": 0.0,
+              "cm": 0.0
             },
             {
               "date": "2026-12-09",
@@ -1265,27 +1265,27 @@
             {
               "date": "2026-12-10",
               "prob": 1.0,
-              "cm": 23.0
+              "cm": 24.3
             },
             {
               "date": "2026-12-11",
               "prob": 1.0,
-              "cm": 18.6
+              "cm": 20.3
             },
             {
               "date": "2026-12-12",
-              "prob": 0.94,
-              "cm": 12.5
+              "prob": 0.92,
+              "cm": 10.7
             },
             {
               "date": "2026-12-13",
-              "prob": 0.76,
-              "cm": 6.3
+              "prob": 0.86,
+              "cm": 7.3
             },
             {
               "date": "2026-12-14",
-              "prob": 0.84,
-              "cm": 15.5
+              "prob": 0.94,
+              "cm": 23.4
             }
           ]
         },
@@ -1295,11 +1295,11 @@
           "lat": 47.26,
           "lon": 11.394,
           "elevation_m": 574,
-          "snow_probability": 0.88,
-          "expected_snow_cm": 9.4,
+          "snow_probability": 0.8,
+          "expected_snow_cm": 6.0,
           "snow_range_cm": [
             0.0,
-            21.8
+            11.7
           ],
           "daily_forecast": [
             {
@@ -1315,27 +1315,27 @@
             {
               "date": "2026-12-10",
               "prob": 0.02,
-              "cm": 0.1
+              "cm": 0.0
             },
             {
               "date": "2026-12-11",
-              "prob": 0.39,
-              "cm": 1.3
+              "prob": 0.29,
+              "cm": 0.8
             },
             {
               "date": "2026-12-12",
-              "prob": 0.65,
-              "cm": 3.4
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.37,
+              "prob": 0.43,
               "cm": 1.3
             },
             {
+              "date": "2026-12-13",
+              "prob": 0.35,
+              "cm": 1.0
+            },
+            {
               "date": "2026-12-14",
-              "prob": 0.53,
-              "cm": 3.3
+              "prob": 0.55,
+              "cm": 2.8
             }
           ]
         }
@@ -1344,14 +1344,114 @@
     {
       "id": "us_rockies",
       "name": "US Rockies",
-      "avg_snow_probability": 0.75,
+      "avg_snow_probability": 0.85,
       "resorts_with_snow": 13,
       "total_resorts": 14,
       "best_resort": {
         "name": "Whitefish",
-        "expected_snow_cm": 17.7
+        "expected_snow_cm": 15.1
       },
       "resorts": [
+        {
+          "name": "Vail",
+          "country": "United States",
+          "lat": 39.64,
+          "lon": -106.374,
+          "elevation_m": 2476,
+          "snow_probability": 1.0,
+          "expected_snow_cm": 5.4,
+          "snow_range_cm": [
+            2.4,
+            8.8
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-08",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-09",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.02,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 1.0,
+              "cm": 4.0
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.43,
+              "cm": 1.3
+            }
+          ]
+        },
+        {
+          "name": "Aspen",
+          "country": "United States",
+          "lat": 39.187,
+          "lon": -106.817,
+          "elevation_m": 2422,
+          "snow_probability": 1.0,
+          "expected_snow_cm": 5.3,
+          "snow_range_cm": [
+            2.4,
+            7.4
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-08",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-09",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 1.0,
+              "cm": 4.5
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.02,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.25,
+              "cm": 0.8
+            }
+          ]
+        },
         {
           "name": "Whitefish",
           "country": "United States",
@@ -1359,145 +1459,45 @@
           "lon": -114.355,
           "elevation_m": 1342,
           "snow_probability": 1.0,
-          "expected_snow_cm": 17.7,
+          "expected_snow_cm": 15.1,
           "snow_range_cm": [
-            11.4,
-            27.9
+            8.9,
+            20.0
           ],
           "daily_forecast": [
             {
               "date": "2026-12-08",
-              "prob": 0.98,
-              "cm": 3.2
+              "prob": 1.0,
+              "cm": 3.8
             },
             {
               "date": "2026-12-09",
               "prob": 1.0,
-              "cm": 7.3
+              "cm": 5.1
             },
             {
               "date": "2026-12-10",
-              "prob": 0.27,
-              "cm": 0.4
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.84,
-              "cm": 3.7
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.18,
-              "cm": 0.3
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.25,
-              "cm": 0.9
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.47,
-              "cm": 1.8
-            }
-          ]
-        },
-        {
-          "name": "Jackson Hole",
-          "country": "United States",
-          "lat": 43.588,
-          "lon": -110.828,
-          "elevation_m": 1924,
-          "snow_probability": 0.94,
-          "expected_snow_cm": 7.0,
-          "snow_range_cm": [
-            1.5,
-            13.9
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.12,
-              "cm": 0.4
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.0,
-              "cm": 0.0
+              "prob": 0.08,
+              "cm": 0.1
             },
             {
               "date": "2026-12-11",
               "prob": 0.67,
+              "cm": 3.0
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.24,
+              "cm": 0.5
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.61,
               "cm": 1.9
             },
             {
-              "date": "2026-12-12",
-              "prob": 0.35,
-              "cm": 0.7
-            },
-            {
-              "date": "2026-12-13",
+              "date": "2026-12-14",
               "prob": 0.2,
-              "cm": 0.7
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.59,
-              "cm": 3.2
-            }
-          ]
-        },
-        {
-          "name": "Big Sky",
-          "country": "United States",
-          "lat": 45.286,
-          "lon": -111.401,
-          "elevation_m": 2286,
-          "snow_probability": 0.94,
-          "expected_snow_cm": 4.9,
-          "snow_range_cm": [
-            1.5,
-            9.3
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.53,
-              "cm": 1.3
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.86,
-              "cm": 2.5
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.1,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.04,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.25,
               "cm": 0.8
             }
           ]
@@ -1508,11 +1508,11 @@
           "lat": 40.458,
           "lon": -106.804,
           "elevation_m": 2103,
-          "snow_probability": 0.94,
-          "expected_snow_cm": 7.7,
+          "snow_probability": 1.0,
+          "expected_snow_cm": 10.4,
           "snow_range_cm": [
-            2.4,
-            15.4
+            5.6,
+            15.8
           ],
           "daily_forecast": [
             {
@@ -1522,33 +1522,33 @@
             },
             {
               "date": "2026-12-09",
-              "prob": 0.39,
-              "cm": 1.0
+              "prob": 0.24,
+              "cm": 0.4
             },
             {
               "date": "2026-12-10",
-              "prob": 0.02,
+              "prob": 0.04,
               "cm": 0.0
             },
             {
               "date": "2026-12-11",
-              "prob": 0.75,
-              "cm": 1.4
+              "prob": 0.25,
+              "cm": 0.4
             },
             {
               "date": "2026-12-12",
-              "prob": 0.8,
-              "cm": 1.9
+              "prob": 1.0,
+              "cm": 6.1
             },
             {
               "date": "2026-12-13",
-              "prob": 0.02,
+              "prob": 0.04,
               "cm": 0.0
             },
             {
               "date": "2026-12-14",
-              "prob": 0.57,
-              "cm": 3.3
+              "prob": 0.65,
+              "cm": 3.4
             }
           ]
         },
@@ -1558,22 +1558,22 @@
           "lat": 45.817,
           "lon": -110.897,
           "elevation_m": 1859,
-          "snow_probability": 0.92,
-          "expected_snow_cm": 5.9,
+          "snow_probability": 0.96,
+          "expected_snow_cm": 6.3,
           "snow_range_cm": [
-            1.5,
-            11.1
+            1.7,
+            10.1
           ],
           "daily_forecast": [
             {
               "date": "2026-12-08",
-              "prob": 0.02,
+              "prob": 0.0,
               "cm": 0.0
             },
             {
               "date": "2026-12-09",
-              "prob": 0.59,
-              "cm": 2.2
+              "prob": 0.73,
+              "cm": 2.8
             },
             {
               "date": "2026-12-10",
@@ -1582,36 +1582,286 @@
             },
             {
               "date": "2026-12-11",
-              "prob": 0.86,
-              "cm": 2.4
+              "prob": 0.75,
+              "cm": 1.6
             },
             {
               "date": "2026-12-12",
-              "prob": 0.29,
-              "cm": 0.6
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.04,
+              "prob": 0.12,
               "cm": 0.1
             },
             {
+              "date": "2026-12-13",
+              "prob": 0.14,
+              "cm": 0.2
+            },
+            {
               "date": "2026-12-14",
-              "prob": 0.18,
-              "cm": 0.6
+              "prob": 0.57,
+              "cm": 1.6
             }
           ]
         },
         {
-          "name": "Vail",
+          "name": "Telluride",
           "country": "United States",
-          "lat": 39.64,
-          "lon": -106.374,
-          "elevation_m": 2476,
-          "snow_probability": 0.9,
-          "expected_snow_cm": 4.1,
+          "lat": 37.937,
+          "lon": -107.812,
+          "elevation_m": 2659,
+          "snow_probability": 0.94,
+          "expected_snow_cm": 3.4,
           "snow_range_cm": [
             1.5,
+            7.0
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-08",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-09",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.9,
+              "cm": 2.3
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.04,
+              "cm": 0.2
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.25,
+              "cm": 0.8
+            }
+          ]
+        },
+        {
+          "name": "Breckenridge",
+          "country": "United States",
+          "lat": 39.481,
+          "lon": -106.046,
+          "elevation_m": 2926,
+          "snow_probability": 0.92,
+          "expected_snow_cm": 3.5,
+          "snow_range_cm": [
+            1.5,
+            6.3
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-08",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-09",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.9,
+              "cm": 2.7
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.02,
+              "cm": 0.1
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.25,
+              "cm": 0.7
+            }
+          ]
+        },
+        {
+          "name": "Big Sky",
+          "country": "United States",
+          "lat": 45.286,
+          "lon": -111.401,
+          "elevation_m": 2286,
+          "snow_probability": 0.9,
+          "expected_snow_cm": 4.0,
+          "snow_range_cm": [
+            1.5,
+            7.1
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-08",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-09",
+              "prob": 0.25,
+              "cm": 0.4
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.82,
+              "cm": 2.4
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.04,
+              "cm": 0.1
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.18,
+              "cm": 0.3
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.35,
+              "cm": 0.8
+            }
+          ]
+        },
+        {
+          "name": "Park City",
+          "country": "United States",
+          "lat": 40.645,
+          "lon": -111.498,
+          "elevation_m": 2103,
+          "snow_probability": 0.86,
+          "expected_snow_cm": 3.4,
+          "snow_range_cm": [
+            0.0,
+            6.9
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-08",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-09",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.65,
+              "cm": 1.2
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.61,
+              "cm": 1.1
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.06,
+              "cm": 0.1
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.39,
+              "cm": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Deer Valley",
+          "country": "United States",
+          "lat": 40.637,
+          "lon": -111.478,
+          "elevation_m": 2003,
+          "snow_probability": 0.86,
+          "expected_snow_cm": 3.4,
+          "snow_range_cm": [
+            0.0,
+            6.9
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-08",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-09",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.65,
+              "cm": 1.2
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.61,
+              "cm": 1.1
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.06,
+              "cm": 0.1
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.39,
+              "cm": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Jackson Hole",
+          "country": "United States",
+          "lat": 43.588,
+          "lon": -110.828,
+          "elevation_m": 1924,
+          "snow_probability": 0.84,
+          "expected_snow_cm": 4.2,
+          "snow_range_cm": [
+            0.0,
             7.9
           ],
           "daily_forecast": [
@@ -1622,8 +1872,8 @@
             },
             {
               "date": "2026-12-09",
-              "prob": 0.04,
-              "cm": 0.1
+              "prob": 0.0,
+              "cm": 0.0
             },
             {
               "date": "2026-12-10",
@@ -1632,273 +1882,23 @@
             },
             {
               "date": "2026-12-11",
+              "prob": 0.45,
+              "cm": 1.0
+            },
+            {
+              "date": "2026-12-12",
               "prob": 0.24,
-              "cm": 0.4
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.88,
-              "cm": 2.4
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.22,
-              "cm": 1.2
-            }
-          ]
-        },
-        {
-          "name": "Aspen",
-          "country": "United States",
-          "lat": 39.187,
-          "lon": -106.817,
-          "elevation_m": 2422,
-          "snow_probability": 0.78,
-          "expected_snow_cm": 3.5,
-          "snow_range_cm": [
-            0.0,
-            8.1
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.22,
-              "cm": 0.3
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.75,
-              "cm": 2.1
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.22,
-              "cm": 1.1
-            }
-          ]
-        },
-        {
-          "name": "Park City",
-          "country": "United States",
-          "lat": 40.645,
-          "lon": -111.498,
-          "elevation_m": 2103,
-          "snow_probability": 0.75,
-          "expected_snow_cm": 4.1,
-          "snow_range_cm": [
-            0.0,
-            10.0
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.55,
-              "cm": 1.5
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.12,
               "cm": 0.3
             },
             {
               "date": "2026-12-13",
-              "prob": 0.08,
-              "cm": 0.3
+              "prob": 0.31,
+              "cm": 0.8
             },
             {
               "date": "2026-12-14",
-              "prob": 0.41,
-              "cm": 2.0
-            }
-          ]
-        },
-        {
-          "name": "Deer Valley",
-          "country": "United States",
-          "lat": 40.637,
-          "lon": -111.478,
-          "elevation_m": 2003,
-          "snow_probability": 0.75,
-          "expected_snow_cm": 4.1,
-          "snow_range_cm": [
-            0.0,
-            10.0
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.55,
-              "cm": 1.5
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.12,
-              "cm": 0.3
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.08,
-              "cm": 0.3
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.41,
-              "cm": 2.0
-            }
-          ]
-        },
-        {
-          "name": "Breckenridge",
-          "country": "United States",
-          "lat": 39.481,
-          "lon": -106.046,
-          "elevation_m": 2926,
-          "snow_probability": 0.69,
-          "expected_snow_cm": 2.8,
-          "snow_range_cm": [
-            0.0,
-            6.4
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.08,
-              "cm": 0.2
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.16,
-              "cm": 0.2
-            },
-            {
-              "date": "2026-12-12",
               "prob": 0.65,
-              "cm": 1.7
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.12,
-              "cm": 0.7
-            }
-          ]
-        },
-        {
-          "name": "Telluride",
-          "country": "United States",
-          "lat": 37.937,
-          "lon": -107.812,
-          "elevation_m": 2659,
-          "snow_probability": 0.61,
-          "expected_snow_cm": 2.9,
-          "snow_range_cm": [
-            0.0,
-            8.1
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.51,
-              "cm": 1.5
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.06,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.27,
-              "cm": 1.3
+              "cm": 2.1
             }
           ]
         },
@@ -1908,11 +1908,11 @@
           "lat": 40.588,
           "lon": -111.637,
           "elevation_m": 2600,
-          "snow_probability": 0.59,
+          "snow_probability": 0.71,
           "expected_snow_cm": 3.2,
           "snow_range_cm": [
             0.0,
-            8.4
+            7.4
           ],
           "daily_forecast": [
             {
@@ -1932,23 +1932,23 @@
             },
             {
               "date": "2026-12-11",
-              "prob": 0.25,
-              "cm": 0.6
+              "prob": 0.43,
+              "cm": 0.9
             },
             {
               "date": "2026-12-12",
-              "prob": 0.04,
-              "cm": 0.1
+              "prob": 0.29,
+              "cm": 0.5
             },
             {
               "date": "2026-12-13",
-              "prob": 0.08,
-              "cm": 0.3
+              "prob": 0.06,
+              "cm": 0.1
             },
             {
               "date": "2026-12-14",
-              "prob": 0.45,
-              "cm": 2.1
+              "prob": 0.47,
+              "cm": 1.8
             }
           ]
         },
@@ -1958,11 +1958,11 @@
           "lat": 40.581,
           "lon": -111.656,
           "elevation_m": 2365,
-          "snow_probability": 0.59,
+          "snow_probability": 0.71,
           "expected_snow_cm": 3.2,
           "snow_range_cm": [
             0.0,
-            8.4
+            7.4
           ],
           "daily_forecast": [
             {
@@ -1982,23 +1982,23 @@
             },
             {
               "date": "2026-12-11",
-              "prob": 0.25,
-              "cm": 0.6
+              "prob": 0.43,
+              "cm": 0.9
             },
             {
               "date": "2026-12-12",
-              "prob": 0.04,
-              "cm": 0.1
+              "prob": 0.29,
+              "cm": 0.5
             },
             {
               "date": "2026-12-13",
-              "prob": 0.08,
-              "cm": 0.3
+              "prob": 0.06,
+              "cm": 0.1
             },
             {
               "date": "2026-12-14",
-              "prob": 0.45,
-              "cm": 2.1
+              "prob": 0.47,
+              "cm": 1.8
             }
           ]
         },
@@ -2008,7 +2008,1961 @@
           "lat": 36.596,
           "lon": -105.454,
           "elevation_m": 2804,
-          "snow_probability": 0.14,
+          "snow_probability": 0.27,
+          "expected_snow_cm": 1.7,
+          "snow_range_cm": [
+            0.0,
+            6.9
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-08",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-09",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.06,
+              "cm": 0.1
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.25,
+              "cm": 1.6
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.02,
+              "cm": 0.1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pyrenees",
+      "name": "Pyrenees",
+      "avg_snow_probability": 0.72,
+      "resorts_with_snow": 3,
+      "total_resorts": 4,
+      "best_resort": {
+        "name": "Baqueira Beret",
+        "expected_snow_cm": 28.8
+      },
+      "resorts": [
+        {
+          "name": "Baqueira Beret",
+          "country": "Spain",
+          "lat": 42.698,
+          "lon": 0.933,
+          "elevation_m": 1500,
+          "snow_probability": 1.0,
+          "expected_snow_cm": 28.8,
+          "snow_range_cm": [
+            10.8,
+            47.4
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.33,
+              "cm": 0.6
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 1.0,
+              "cm": 15.5
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.69,
+              "cm": 5.5
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.33,
+              "cm": 1.6
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.39,
+              "cm": 5.4
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.14,
+              "cm": 0.3
+            }
+          ]
+        },
+        {
+          "name": "Grandvalira",
+          "country": "Andorra",
+          "lat": 42.551,
+          "lon": 1.745,
+          "elevation_m": 1710,
+          "snow_probability": 0.9,
+          "expected_snow_cm": 6.8,
+          "snow_range_cm": [
+            1.5,
+            14.7
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.08,
+              "cm": 0.1
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.86,
+              "cm": 4.1
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.24,
+              "cm": 0.8
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.06,
+              "cm": 0.2
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.25,
+              "cm": 1.6
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.0,
+              "cm": 0.0
+            }
+          ]
+        },
+        {
+          "name": "Font-Romeu",
+          "country": "France",
+          "lat": 42.504,
+          "lon": 2.041,
+          "elevation_m": 1800,
+          "snow_probability": 0.88,
+          "expected_snow_cm": 5.5,
+          "snow_range_cm": [
+            0.0,
+            12.5
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.1,
+              "cm": 0.1
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.82,
+              "cm": 3.3
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.18,
+              "cm": 0.5
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.08,
+              "cm": 0.2
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.2,
+              "cm": 1.4
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.0,
+              "cm": 0.0
+            }
+          ]
+        },
+        {
+          "name": "Cauterets",
+          "country": "France",
+          "lat": 42.893,
+          "lon": -0.117,
+          "elevation_m": 932,
+          "snow_probability": 0.1,
+          "expected_snow_cm": 0.5,
+          "snow_range_cm": [
+            0.0,
+            0.0
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.02,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.1,
+              "cm": 0.5
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.0,
+              "cm": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "northeast_usa",
+      "name": "Northeast USA",
+      "avg_snow_probability": 0.61,
+      "resorts_with_snow": 5,
+      "total_resorts": 7,
+      "best_resort": {
+        "name": "Sugarloaf",
+        "expected_snow_cm": 30.2
+      },
+      "resorts": [
+        {
+          "name": "Sugarloaf",
+          "country": "United States",
+          "lat": 45.031,
+          "lon": -70.313,
+          "elevation_m": 640,
+          "snow_probability": 0.98,
+          "expected_snow_cm": 30.2,
+          "snow_range_cm": [
+            9.0,
+            57.2
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.02,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.75,
+              "cm": 7.7
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.96,
+              "cm": 22.5
+            }
+          ]
+        },
+        {
+          "name": "Killington",
+          "country": "United States",
+          "lat": 43.604,
+          "lon": -72.82,
+          "elevation_m": 1000,
+          "snow_probability": 0.78,
+          "expected_snow_cm": 7.8,
+          "snow_range_cm": [
+            0.0,
+            15.7
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-08",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-09",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.78,
+              "cm": 7.8
+            }
+          ]
+        },
+        {
+          "name": "Jay Peak",
+          "country": "United States",
+          "lat": 44.938,
+          "lon": -72.506,
+          "elevation_m": 585,
+          "snow_probability": 0.76,
+          "expected_snow_cm": 9.1,
+          "snow_range_cm": [
+            0.0,
+            25.9
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.33,
+              "cm": 0.7
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.1,
+              "cm": 0.2
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.02,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.45,
+              "cm": 4.4
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.43,
+              "cm": 3.7
+            }
+          ]
+        },
+        {
+          "name": "Whiteface",
+          "country": "United States",
+          "lat": 44.366,
+          "lon": -73.903,
+          "elevation_m": 377,
+          "snow_probability": 0.75,
+          "expected_snow_cm": 11.9,
+          "snow_range_cm": [
+            0.0,
+            30.5
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.08,
+              "cm": 0.1
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.06,
+              "cm": 0.1
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.02,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.61,
+              "cm": 6.2
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.47,
+              "cm": 5.4
+            }
+          ]
+        },
+        {
+          "name": "Sugarbush",
+          "country": "United States",
+          "lat": 44.136,
+          "lon": -72.901,
+          "elevation_m": 823,
+          "snow_probability": 0.65,
+          "expected_snow_cm": 8.4,
+          "snow_range_cm": [
+            0.0,
+            25.1
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.02,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.14,
+              "cm": 0.4
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.49,
+              "cm": 4.2
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.41,
+              "cm": 3.8
+            }
+          ]
+        },
+        {
+          "name": "Stowe",
+          "country": "United States",
+          "lat": 44.53,
+          "lon": -72.781,
+          "elevation_m": 390,
+          "snow_probability": 0.27,
+          "expected_snow_cm": 0.9,
+          "snow_range_cm": [
+            0.0,
+            3.5
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-08",
+              "prob": 0.02,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-09",
+              "prob": 0.06,
+              "cm": 0.1
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.16,
+              "cm": 0.4
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.12,
+              "cm": 0.4
+            }
+          ]
+        },
+        {
+          "name": "Sunday River",
+          "country": "United States",
+          "lat": 44.473,
+          "lon": -70.856,
+          "elevation_m": 244,
+          "snow_probability": 0.06,
+          "expected_snow_cm": 0.1,
+          "snow_range_cm": [
+            0.0,
+            0.0
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.04,
+              "cm": 0.1
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.02,
+              "cm": 0.1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "andes",
+      "name": "Andes",
+      "avg_snow_probability": 0.6,
+      "resorts_with_snow": 3,
+      "total_resorts": 5,
+      "best_resort": {
+        "name": "Valle Nevado",
+        "expected_snow_cm": 64.5
+      },
+      "resorts": [
+        {
+          "name": "Valle Nevado",
+          "country": "Chile",
+          "lat": -33.376,
+          "lon": -70.254,
+          "elevation_m": 2860,
+          "snow_probability": 1.0,
+          "expected_snow_cm": 64.5,
+          "snow_range_cm": [
+            40.4,
+            87.3
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.98,
+              "cm": 7.2
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.94,
+              "cm": 4.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 1.0,
+              "cm": 12.5
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 1.0,
+              "cm": 23.3
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 1.0,
+              "cm": 16.8
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.35,
+              "cm": 0.7
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.0,
+              "cm": 0.0
+            }
+          ]
+        },
+        {
+          "name": "Portillo",
+          "country": "Chile",
+          "lat": -32.838,
+          "lon": -70.131,
+          "elevation_m": 2590,
+          "snow_probability": 1.0,
+          "expected_snow_cm": 48.8,
+          "snow_range_cm": [
+            30.0,
+            67.7
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.96,
+              "cm": 5.2
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.98,
+              "cm": 6.6
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 1.0,
+              "cm": 15.7
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.98,
+              "cm": 13.8
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.86,
+              "cm": 7.1
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.33,
+              "cm": 0.4
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.0,
+              "cm": 0.0
+            }
+          ]
+        },
+        {
+          "name": "Las Lenas",
+          "country": "Argentina",
+          "lat": -35.135,
+          "lon": -70.075,
+          "elevation_m": 2240,
+          "snow_probability": 1.0,
+          "expected_snow_cm": 12.1,
+          "snow_range_cm": [
+            4.4,
+            18.9
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.2,
+              "cm": 0.3
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.29,
+              "cm": 0.6
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.45,
+              "cm": 0.8
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.92,
+              "cm": 8.0
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.57,
+              "cm": 2.4
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.06,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.0,
+              "cm": 0.0
+            }
+          ]
+        },
+        {
+          "name": "Cerro Catedral",
+          "country": "Argentina",
+          "lat": -41.169,
+          "lon": -71.441,
+          "elevation_m": 1030,
+          "snow_probability": 0.0,
+          "expected_snow_cm": 0.0,
+          "snow_range_cm": [
+            0.0,
+            0.0
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.0,
+              "cm": 0.0
+            }
+          ]
+        },
+        {
+          "name": "Chapelco",
+          "country": "Argentina",
+          "lat": -40.127,
+          "lon": -71.231,
+          "elevation_m": 1250,
+          "snow_probability": 0.0,
+          "expected_snow_cm": 0.0,
+          "snow_range_cm": [
+            0.0,
+            0.0
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.0,
+              "cm": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceania",
+      "name": "Oceania",
+      "avg_snow_probability": 0.59,
+      "resorts_with_snow": 4,
+      "total_resorts": 7,
+      "best_resort": {
+        "name": "Cardrona",
+        "expected_snow_cm": 117.3
+      },
+      "resorts": [
+        {
+          "name": "Coronet Peak",
+          "country": "New Zealand",
+          "lat": -45.03,
+          "lon": 168.723,
+          "elevation_m": 1649,
+          "snow_probability": 1.0,
+          "expected_snow_cm": 27.8,
+          "snow_range_cm": [
+            5.2,
+            61.9
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.49,
+              "cm": 12.8
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 1.0,
+              "cm": 10.3
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.69,
+              "cm": 4.5
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.08,
+              "cm": 0.2
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.06,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.0,
+              "cm": 0.0
+            }
+          ]
+        },
+        {
+          "name": "The Remarkables",
+          "country": "New Zealand",
+          "lat": -45.051,
+          "lon": 168.818,
+          "elevation_m": 1586,
+          "snow_probability": 1.0,
+          "expected_snow_cm": 113.5,
+          "snow_range_cm": [
+            96.5,
+            138.6
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 1.0,
+              "cm": 65.2
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 1.0,
+              "cm": 20.6
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 1.0,
+              "cm": 14.3
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.16,
+              "cm": 0.3
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.41,
+              "cm": 1.6
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.76,
+              "cm": 10.8
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.18,
+              "cm": 0.7
+            }
+          ]
+        },
+        {
+          "name": "Cardrona",
+          "country": "New Zealand",
+          "lat": -44.869,
+          "lon": 168.941,
+          "elevation_m": 1670,
+          "snow_probability": 1.0,
+          "expected_snow_cm": 117.3,
+          "snow_range_cm": [
+            95.6,
+            142.7
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 1.0,
+              "cm": 68.4
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 1.0,
+              "cm": 20.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 1.0,
+              "cm": 13.7
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.08,
+              "cm": 0.2
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.47,
+              "cm": 2.0
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.76,
+              "cm": 12.4
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.1,
+              "cm": 0.5
+            }
+          ]
+        },
+        {
+          "name": "Treble Cone",
+          "country": "New Zealand",
+          "lat": -44.634,
+          "lon": 168.903,
+          "elevation_m": 1260,
+          "snow_probability": 1.0,
+          "expected_snow_cm": 63.3,
+          "snow_range_cm": [
+            16.6,
+            119.0
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.88,
+              "cm": 39.1
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.98,
+              "cm": 14.7
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.71,
+              "cm": 8.2
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.08,
+              "cm": 0.2
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.37,
+              "cm": 1.2
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.02,
+              "cm": 0.0
+            }
+          ]
+        },
+        {
+          "name": "Perisher",
+          "country": "Australia",
+          "lat": -36.407,
+          "lon": 148.41,
+          "elevation_m": 1720,
+          "snow_probability": 0.1,
+          "expected_snow_cm": 0.4,
+          "snow_range_cm": [
+            0.0,
+            0.0
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.1,
+              "cm": 0.4
+            }
+          ]
+        },
+        {
+          "name": "Thredbo",
+          "country": "Australia",
+          "lat": -36.5,
+          "lon": 148.307,
+          "elevation_m": 1365,
+          "snow_probability": 0.0,
+          "expected_snow_cm": 0.0,
+          "snow_range_cm": [
+            0.0,
+            0.0
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.0,
+              "cm": 0.0
+            }
+          ]
+        },
+        {
+          "name": "Falls Creek",
+          "country": "Australia",
+          "lat": -36.863,
+          "lon": 147.275,
+          "elevation_m": 1500,
+          "snow_probability": 0.0,
+          "expected_snow_cm": 0.0,
+          "snow_range_cm": [
+            0.0,
+            0.0
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.0,
+              "cm": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "japanese_alps",
+      "name": "Japanese Alps",
+      "avg_snow_probability": 0.5,
+      "resorts_with_snow": 3,
+      "total_resorts": 6,
+      "best_resort": {
+        "name": "Shiga Kogen",
+        "expected_snow_cm": 20.5
+      },
+      "resorts": [
+        {
+          "name": "Shiga Kogen",
+          "country": "Japan",
+          "lat": 36.685,
+          "lon": 138.523,
+          "elevation_m": 1340,
+          "snow_probability": 1.0,
+          "expected_snow_cm": 20.5,
+          "snow_range_cm": [
+            6.9,
+            37.9
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.86,
+              "cm": 3.3
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.41,
+              "cm": 1.3
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.2,
+              "cm": 0.3
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.12,
+              "cm": 0.5
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.71,
+              "cm": 2.3
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.9,
+              "cm": 10.8
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.53,
+              "cm": 2.0
+            }
+          ]
+        },
+        {
+          "name": "Hakuba",
+          "country": "Japan",
+          "lat": 36.698,
+          "lon": 137.832,
+          "elevation_m": 703,
+          "snow_probability": 0.96,
+          "expected_snow_cm": 13.5,
+          "snow_range_cm": [
+            1.6,
+            30.3
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.06,
+              "cm": 0.1
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.12,
+              "cm": 0.4
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.24,
+              "cm": 0.8
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.92,
+              "cm": 10.2
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.55,
+              "cm": 2.1
+            }
+          ]
+        },
+        {
+          "name": "Nozawa Onsen",
+          "country": "Japan",
+          "lat": 36.922,
+          "lon": 138.44,
+          "elevation_m": 565,
+          "snow_probability": 0.88,
+          "expected_snow_cm": 10.1,
+          "snow_range_cm": [
+            0.0,
+            20.7
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.06,
+              "cm": 0.1
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.78,
+              "cm": 7.9
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.63,
+              "cm": 2.1
+            }
+          ]
+        },
+        {
+          "name": "Furano",
+          "country": "Japan",
+          "lat": 43.34,
+          "lon": 142.383,
+          "elevation_m": 245,
+          "snow_probability": 0.08,
+          "expected_snow_cm": 0.3,
+          "snow_range_cm": [
+            0.0,
+            0.0
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.08,
+              "cm": 0.3
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.02,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.0,
+              "cm": 0.0
+            }
+          ]
+        },
+        {
+          "name": "Niseko",
+          "country": "Japan",
+          "lat": 42.863,
+          "lon": 140.687,
+          "elevation_m": 343,
+          "snow_probability": 0.06,
+          "expected_snow_cm": 0.3,
+          "snow_range_cm": [
+            0.0,
+            0.0
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.04,
+              "cm": 0.3
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.02,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.0,
+              "cm": 0.0
+            }
+          ]
+        },
+        {
+          "name": "Rusutsu",
+          "country": "Japan",
+          "lat": 42.748,
+          "lon": 140.897,
+          "elevation_m": 400,
+          "snow_probability": 0.04,
+          "expected_snow_cm": 0.2,
+          "snow_range_cm": [
+            0.0,
+            0.0
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.04,
+              "cm": 0.2
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.0,
+              "cm": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scandinavia",
+      "name": "Scandinavia",
+      "avg_snow_probability": 0.46,
+      "resorts_with_snow": 4,
+      "total_resorts": 6,
+      "best_resort": {
+        "name": "Geilo",
+        "expected_snow_cm": 4.2
+      },
+      "resorts": [
+        {
+          "name": "Geilo",
+          "country": "Norway",
+          "lat": 60.534,
+          "lon": 8.207,
+          "elevation_m": 800,
+          "snow_probability": 0.78,
+          "expected_snow_cm": 4.2,
+          "snow_range_cm": [
+            0.0,
+            10.6
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.43,
+              "cm": 0.8
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.02,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.02,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.06,
+              "cm": 0.1
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.1,
+              "cm": 0.3
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.47,
+              "cm": 3.0
+            }
+          ]
+        },
+        {
+          "name": "Trysil",
+          "country": "Norway",
+          "lat": 61.316,
+          "lon": 12.267,
+          "elevation_m": 415,
+          "snow_probability": 0.69,
+          "expected_snow_cm": 2.7,
+          "snow_range_cm": [
+            0.0,
+            6.6
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.51,
+              "cm": 1.1
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.06,
+              "cm": 0.1
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.27,
+              "cm": 1.6
+            }
+          ]
+        },
+        {
+          "name": "Are",
+          "country": "Sweden",
+          "lat": 63.398,
+          "lon": 13.074,
+          "elevation_m": 380,
+          "snow_probability": 0.67,
+          "expected_snow_cm": 2.7,
+          "snow_range_cm": [
+            0.0,
+            7.4
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.06,
+              "cm": 0.1
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.59,
+              "cm": 1.8
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.02,
+              "cm": 0.1
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.18,
+              "cm": 0.8
+            }
+          ]
+        },
+        {
+          "name": "Hemsedal",
+          "country": "Norway",
+          "lat": 60.862,
+          "lon": 8.394,
+          "elevation_m": 659,
+          "snow_probability": 0.55,
+          "expected_snow_cm": 2.8,
+          "snow_range_cm": [
+            0.0,
+            7.4
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.08,
+              "cm": 0.1
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.08,
+              "cm": 0.1
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.04,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.02,
+              "cm": 0.1
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.04,
+              "cm": 0.2
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.41,
+              "cm": 2.3
+            }
+          ]
+        },
+        {
+          "name": "Levi",
+          "country": "Finland",
+          "lat": 67.802,
+          "lon": 24.826,
+          "elevation_m": 205,
+          "snow_probability": 0.08,
+          "expected_snow_cm": 0.4,
+          "snow_range_cm": [
+            0.0,
+            0.0
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.04,
+              "cm": 0.1
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.04,
+              "cm": 0.1
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.04,
+              "cm": 0.2
+            }
+          ]
+        },
+        {
+          "name": "Ruka",
+          "country": "Finland",
+          "lat": 66.165,
+          "lon": 29.151,
+          "elevation_m": 200,
+          "snow_probability": 0.0,
+          "expected_snow_cm": 0.0,
+          "snow_range_cm": [
+            0.0,
+            0.0
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-09",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-15",
+              "prob": 0.0,
+              "cm": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dolomites",
+      "name": "Dolomites",
+      "avg_snow_probability": 0.31,
+      "resorts_with_snow": 1,
+      "total_resorts": 1,
+      "best_resort": {
+        "name": "Cortina d'Ampezzo",
+        "expected_snow_cm": 0.9
+      },
+      "resorts": [
+        {
+          "name": "Cortina d'Ampezzo",
+          "country": "Italy",
+          "lat": 46.537,
+          "lon": 12.135,
+          "elevation_m": 1224,
+          "snow_probability": 0.31,
+          "expected_snow_cm": 0.9,
+          "snow_range_cm": [
+            0.0,
+            3.4
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-08",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-09",
+              "prob": 0.02,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.12,
+              "cm": 0.2
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.16,
+              "cm": 0.2
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.14,
+              "cm": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sierra_nevada",
+      "name": "Sierra Nevada",
+      "avg_snow_probability": 0.06,
+      "resorts_with_snow": 0,
+      "total_resorts": 5,
+      "best_resort": {
+        "name": "Palisqualpine",
+        "expected_snow_cm": 0.4
+      },
+      "resorts": [
+        {
+          "name": "Palisqualpine",
+          "country": "United States",
+          "lat": 39.197,
+          "lon": -120.235,
+          "elevation_m": 1890,
+          "snow_probability": 0.22,
           "expected_snow_cm": 0.4,
           "snow_range_cm": [
             0.0,
@@ -2032,1965 +3986,11 @@
             },
             {
               "date": "2026-12-11",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.02,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.12,
-              "cm": 0.3
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.0,
-              "cm": 0.0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "pyrenees",
-      "name": "Pyrenees",
-      "avg_snow_probability": 0.74,
-      "resorts_with_snow": 3,
-      "total_resorts": 4,
-      "best_resort": {
-        "name": "Baqueira Beret",
-        "expected_snow_cm": 26.2
-      },
-      "resorts": [
-        {
-          "name": "Baqueira Beret",
-          "country": "Spain",
-          "lat": 42.698,
-          "lon": 0.933,
-          "elevation_m": 1500,
-          "snow_probability": 1.0,
-          "expected_snow_cm": 26.2,
-          "snow_range_cm": [
-            10.8,
-            41.1
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.59,
-              "cm": 1.5
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 1.0,
-              "cm": 15.4
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.49,
-              "cm": 3.6
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.25,
-              "cm": 1.9
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.41,
-              "cm": 3.8
-            }
-          ]
-        },
-        {
-          "name": "Grandvalira",
-          "country": "Andorra",
-          "lat": 42.551,
-          "lon": 1.745,
-          "elevation_m": 1710,
-          "snow_probability": 0.88,
-          "expected_snow_cm": 7.0,
-          "snow_range_cm": [
-            0.0,
-            14.2
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.29,
-              "cm": 0.5
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.84,
-              "cm": 4.0
-            },
-            {
-              "date": "2026-12-12",
               "prob": 0.22,
-              "cm": 0.9
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.1,
-              "cm": 0.3
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.12,
-              "cm": 1.2
-            }
-          ]
-        },
-        {
-          "name": "Font-Romeu",
-          "country": "France",
-          "lat": 42.504,
-          "lon": 2.041,
-          "elevation_m": 1800,
-          "snow_probability": 0.88,
-          "expected_snow_cm": 5.6,
-          "snow_range_cm": [
-            0.0,
-            10.5
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.24,
-              "cm": 0.5
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.82,
-              "cm": 3.6
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.12,
-              "cm": 0.5
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.08,
-              "cm": 0.2
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.08,
-              "cm": 0.8
-            }
-          ]
-        },
-        {
-          "name": "Cauterets",
-          "country": "France",
-          "lat": 42.893,
-          "lon": -0.117,
-          "elevation_m": 932,
-          "snow_probability": 0.22,
-          "expected_snow_cm": 1.9,
-          "snow_range_cm": [
-            0.0,
-            3.2
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.06,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.04,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.02,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.12,
-              "cm": 1.7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "japanese_alps",
-      "name": "Japanese Alps",
-      "avg_snow_probability": 0.63,
-      "resorts_with_snow": 4,
-      "total_resorts": 6,
-      "best_resort": {
-        "name": "Shiga Kogen",
-        "expected_snow_cm": 19.9
-      },
-      "resorts": [
-        {
-          "name": "Shiga Kogen",
-          "country": "Japan",
-          "lat": 36.685,
-          "lon": 138.523,
-          "elevation_m": 1340,
-          "snow_probability": 1.0,
-          "expected_snow_cm": 19.9,
-          "snow_range_cm": [
-            8.2,
-            32.3
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.43,
-              "cm": 0.9
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.86,
-              "cm": 2.9
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.75,
-              "cm": 2.5
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.35,
-              "cm": 0.8
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.18,
-              "cm": 0.4
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.39,
-              "cm": 2.7
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.88,
-              "cm": 9.6
-            }
-          ]
-        },
-        {
-          "name": "Hakuba",
-          "country": "Japan",
-          "lat": 36.698,
-          "lon": 137.832,
-          "elevation_m": 703,
-          "snow_probability": 0.98,
-          "expected_snow_cm": 14.1,
-          "snow_range_cm": [
-            3.4,
-            25.4
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.16,
-              "cm": 0.4
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.06,
-              "cm": 0.3
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.1,
-              "cm": 0.2
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.27,
-              "cm": 1.3
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.31,
-              "cm": 1.5
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.88,
-              "cm": 10.5
-            }
-          ]
-        },
-        {
-          "name": "Nozawa Onsen",
-          "country": "Japan",
-          "lat": 36.922,
-          "lon": 138.44,
-          "elevation_m": 565,
-          "snow_probability": 0.82,
-          "expected_snow_cm": 7.5,
-          "snow_range_cm": [
-            0.0,
-            16.8
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.02,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.02,
-              "cm": 0.2
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.02,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.04,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.8,
-              "cm": 7.2
-            }
-          ]
-        },
-        {
-          "name": "Furano",
-          "country": "Japan",
-          "lat": 43.34,
-          "lon": 142.383,
-          "elevation_m": 245,
-          "snow_probability": 0.53,
-          "expected_snow_cm": 1.3,
-          "snow_range_cm": [
-            0.0,
-            3.0
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.41,
-              "cm": 0.3
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.06,
-              "cm": 0.2
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.04,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.14,
-              "cm": 0.7
-            }
-          ]
-        },
-        {
-          "name": "Rusutsu",
-          "country": "Japan",
-          "lat": 42.748,
-          "lon": 140.897,
-          "elevation_m": 400,
-          "snow_probability": 0.25,
-          "expected_snow_cm": 0.9,
-          "snow_range_cm": [
-            0.0,
-            1.5
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.12,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.1,
-              "cm": 0.2
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.06,
-              "cm": 0.3
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.06,
-              "cm": 0.3
-            }
-          ]
-        },
-        {
-          "name": "Niseko",
-          "country": "Japan",
-          "lat": 42.863,
-          "lon": 140.687,
-          "elevation_m": 343,
-          "snow_probability": 0.18,
-          "expected_snow_cm": 0.8,
-          "snow_range_cm": [
-            0.0,
-            0.7
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.08,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.06,
-              "cm": 0.2
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.06,
-              "cm": 0.3
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.06,
-              "cm": 0.3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "andes",
-      "name": "Andes",
-      "avg_snow_probability": 0.59,
-      "resorts_with_snow": 3,
-      "total_resorts": 5,
-      "best_resort": {
-        "name": "Valle Nevado",
-        "expected_snow_cm": 66.7
-      },
-      "resorts": [
-        {
-          "name": "Valle Nevado",
-          "country": "Chile",
-          "lat": -33.376,
-          "lon": -70.254,
-          "elevation_m": 2860,
-          "snow_probability": 1.0,
-          "expected_snow_cm": 66.7,
-          "snow_range_cm": [
-            39.2,
-            92.6
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.35,
-              "cm": 1.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.76,
-              "cm": 4.3
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 1.0,
-              "cm": 10.5
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 1.0,
-              "cm": 16.8
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 1.0,
-              "cm": 24.6
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.84,
-              "cm": 9.2
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.25,
-              "cm": 0.3
-            }
-          ]
-        },
-        {
-          "name": "Portillo",
-          "country": "Chile",
-          "lat": -32.838,
-          "lon": -70.131,
-          "elevation_m": 2590,
-          "snow_probability": 1.0,
-          "expected_snow_cm": 57.0,
-          "snow_range_cm": [
-            38.3,
-            75.0
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.39,
-              "cm": 0.8
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.73,
-              "cm": 3.4
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 1.0,
-              "cm": 13.2
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 1.0,
-              "cm": 16.2
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 1.0,
-              "cm": 18.1
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.9,
-              "cm": 5.0
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.22,
-              "cm": 0.2
-            }
-          ]
-        },
-        {
-          "name": "Las Lenas",
-          "country": "Argentina",
-          "lat": -35.135,
-          "lon": -70.075,
-          "elevation_m": 2240,
-          "snow_probability": 0.92,
-          "expected_snow_cm": 9.4,
-          "snow_range_cm": [
-            1.7,
-            16.6
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.08,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.71,
-              "cm": 2.2
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.53,
-              "cm": 1.6
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.69,
-              "cm": 4.9
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.29,
-              "cm": 0.5
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.02,
-              "cm": 0.0
-            }
-          ]
-        },
-        {
-          "name": "Cerro Catedral",
-          "country": "Argentina",
-          "lat": -41.169,
-          "lon": -71.441,
-          "elevation_m": 1030,
-          "snow_probability": 0.02,
-          "expected_snow_cm": 0.0,
-          "snow_range_cm": [
-            0.0,
-            0.0
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.02,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.0,
-              "cm": 0.0
-            }
-          ]
-        },
-        {
-          "name": "Chapelco",
-          "country": "Argentina",
-          "lat": -40.127,
-          "lon": -71.231,
-          "elevation_m": 1250,
-          "snow_probability": 0.0,
-          "expected_snow_cm": 0.0,
-          "snow_range_cm": [
-            0.0,
-            0.0
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.0,
-              "cm": 0.0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "oceania",
-      "name": "Oceania",
-      "avg_snow_probability": 0.57,
-      "resorts_with_snow": 4,
-      "total_resorts": 7,
-      "best_resort": {
-        "name": "Cardrona",
-        "expected_snow_cm": 119.3
-      },
-      "resorts": [
-        {
-          "name": "Coronet Peak",
-          "country": "New Zealand",
-          "lat": -45.03,
-          "lon": 168.723,
-          "elevation_m": 1649,
-          "snow_probability": 1.0,
-          "expected_snow_cm": 32.9,
-          "snow_range_cm": [
-            12.3,
-            61.4
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.04,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.71,
-              "cm": 11.6
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.96,
-              "cm": 11.7
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.88,
-              "cm": 9.2
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.08,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.04,
-              "cm": 0.2
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.0,
-              "cm": 0.0
-            }
-          ]
-        },
-        {
-          "name": "The Remarkables",
-          "country": "New Zealand",
-          "lat": -45.051,
-          "lon": 168.818,
-          "elevation_m": 1586,
-          "snow_probability": 1.0,
-          "expected_snow_cm": 115.1,
-          "snow_range_cm": [
-            92.7,
-            132.4
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 1.0,
-              "cm": 6.5
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 1.0,
-              "cm": 59.1
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 1.0,
-              "cm": 22.5
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.98,
-              "cm": 17.2
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.31,
-              "cm": 0.9
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.24,
-              "cm": 1.4
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.69,
-              "cm": 7.4
-            }
-          ]
-        },
-        {
-          "name": "Cardrona",
-          "country": "New Zealand",
-          "lat": -44.869,
-          "lon": 168.941,
-          "elevation_m": 1670,
-          "snow_probability": 1.0,
-          "expected_snow_cm": 119.3,
-          "snow_range_cm": [
-            97.5,
-            138.1
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 1.0,
-              "cm": 8.1
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 1.0,
-              "cm": 63.3
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 1.0,
-              "cm": 22.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.98,
-              "cm": 14.7
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.24,
-              "cm": 0.6
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.29,
-              "cm": 1.6
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.73,
-              "cm": 9.0
-            }
-          ]
-        },
-        {
-          "name": "Treble Cone",
-          "country": "New Zealand",
-          "lat": -44.634,
-          "lon": 168.903,
-          "elevation_m": 1260,
-          "snow_probability": 1.0,
-          "expected_snow_cm": 63.9,
-          "snow_range_cm": [
-            33.4,
-            108.3
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 1.0,
-              "cm": 7.6
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 1.0,
-              "cm": 30.1
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.98,
-              "cm": 15.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.84,
-              "cm": 9.8
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.12,
-              "cm": 0.2
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.24,
-              "cm": 1.2
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.0,
-              "cm": 0.0
-            }
-          ]
-        },
-        {
-          "name": "Perisher",
-          "country": "Australia",
-          "lat": -36.407,
-          "lon": 148.41,
-          "elevation_m": 1720,
-          "snow_probability": 0.02,
-          "expected_snow_cm": 0.0,
-          "snow_range_cm": [
-            0.0,
-            0.0
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.02,
-              "cm": 0.0
-            }
-          ]
-        },
-        {
-          "name": "Thredbo",
-          "country": "Australia",
-          "lat": -36.5,
-          "lon": 148.307,
-          "elevation_m": 1365,
-          "snow_probability": 0.0,
-          "expected_snow_cm": 0.0,
-          "snow_range_cm": [
-            0.0,
-            0.0
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.0,
-              "cm": 0.0
-            }
-          ]
-        },
-        {
-          "name": "Falls Creek",
-          "country": "Australia",
-          "lat": -36.863,
-          "lon": 147.275,
-          "elevation_m": 1500,
-          "snow_probability": 0.0,
-          "expected_snow_cm": 0.0,
-          "snow_range_cm": [
-            0.0,
-            0.0
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.0,
-              "cm": 0.0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "northeast_usa",
-      "name": "Northeast USA",
-      "avg_snow_probability": 0.52,
-      "resorts_with_snow": 6,
-      "total_resorts": 7,
-      "best_resort": {
-        "name": "Sugarloaf",
-        "expected_snow_cm": 9.7
-      },
-      "resorts": [
-        {
-          "name": "Jay Peak",
-          "country": "United States",
-          "lat": 44.938,
-          "lon": -72.506,
-          "elevation_m": 585,
-          "snow_probability": 0.78,
-          "expected_snow_cm": 5.1,
-          "snow_range_cm": [
-            0.0,
-            10.4
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.51,
-              "cm": 1.4
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.04,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.04,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.02,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.55,
-              "cm": 3.6
-            }
-          ]
-        },
-        {
-          "name": "Killington",
-          "country": "United States",
-          "lat": 43.604,
-          "lon": -72.82,
-          "elevation_m": 1000,
-          "snow_probability": 0.73,
-          "expected_snow_cm": 9.5,
-          "snow_range_cm": [
-            0.0,
-            23.2
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.08,
               "cm": 0.4
             },
             {
               "date": "2026-12-12",
-              "prob": 0.02,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.02,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.73,
-              "cm": 9.0
-            }
-          ]
-        },
-        {
-          "name": "Sugarloaf",
-          "country": "United States",
-          "lat": 45.031,
-          "lon": -70.313,
-          "elevation_m": 640,
-          "snow_probability": 0.71,
-          "expected_snow_cm": 9.7,
-          "snow_range_cm": [
-            0.0,
-            26.0
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.22,
-              "cm": 1.1
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.24,
-              "cm": 0.8
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.61,
-              "cm": 7.8
-            }
-          ]
-        },
-        {
-          "name": "Whiteface",
-          "country": "United States",
-          "lat": 44.366,
-          "lon": -73.903,
-          "elevation_m": 377,
-          "snow_probability": 0.55,
-          "expected_snow_cm": 4.4,
-          "snow_range_cm": [
-            0.0,
-            12.4
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.04,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.02,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.04,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.53,
-              "cm": 4.2
-            }
-          ]
-        },
-        {
-          "name": "Sugarbush",
-          "country": "United States",
-          "lat": 44.136,
-          "lon": -72.901,
-          "elevation_m": 823,
-          "snow_probability": 0.47,
-          "expected_snow_cm": 3.6,
-          "snow_range_cm": [
-            0.0,
-            9.4
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.04,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.08,
-              "cm": 0.2
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.02,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.41,
-              "cm": 3.3
-            }
-          ]
-        },
-        {
-          "name": "Stowe",
-          "country": "United States",
-          "lat": 44.53,
-          "lon": -72.781,
-          "elevation_m": 390,
-          "snow_probability": 0.33,
-          "expected_snow_cm": 0.7,
-          "snow_range_cm": [
-            0.0,
-            2.2
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.02,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.18,
-              "cm": 0.3
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.02,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.06,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.08,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.1,
-              "cm": 0.2
-            }
-          ]
-        },
-        {
-          "name": "Sunday River",
-          "country": "United States",
-          "lat": 44.473,
-          "lon": -70.856,
-          "elevation_m": 244,
-          "snow_probability": 0.08,
-          "expected_snow_cm": 0.1,
-          "snow_range_cm": [
-            0.0,
-            0.0
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.06,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.02,
-              "cm": 0.0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "scandinavia",
-      "name": "Scandinavia",
-      "avg_snow_probability": 0.38,
-      "resorts_with_snow": 3,
-      "total_resorts": 6,
-      "best_resort": {
-        "name": "Are",
-        "expected_snow_cm": 3.1
-      },
-      "resorts": [
-        {
-          "name": "Trysil",
-          "country": "Norway",
-          "lat": 61.316,
-          "lon": 12.267,
-          "elevation_m": 415,
-          "snow_probability": 0.71,
-          "expected_snow_cm": 2.4,
-          "snow_range_cm": [
-            0.0,
-            5.4
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.63,
-              "cm": 1.5
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.18,
-              "cm": 0.4
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.02,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.12,
-              "cm": 0.4
-            }
-          ]
-        },
-        {
-          "name": "Are",
-          "country": "Sweden",
-          "lat": 63.398,
-          "lon": 13.074,
-          "elevation_m": 380,
-          "snow_probability": 0.67,
-          "expected_snow_cm": 3.1,
-          "snow_range_cm": [
-            0.0,
-            7.9
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.14,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.14,
-              "cm": 0.2
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.55,
-              "cm": 2.5
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.1,
-              "cm": 0.2
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.04,
-              "cm": 0.2
-            }
-          ]
-        },
-        {
-          "name": "Levi",
-          "country": "Finland",
-          "lat": 67.802,
-          "lon": 24.826,
-          "elevation_m": 205,
-          "snow_probability": 0.33,
-          "expected_snow_cm": 0.9,
-          "snow_range_cm": [
-            0.0,
-            1.8
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.22,
-              "cm": 0.3
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.1,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.12,
-              "cm": 0.4
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.02,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.0,
-              "cm": 0.0
-            }
-          ]
-        },
-        {
-          "name": "Geilo",
-          "country": "Norway",
-          "lat": 60.534,
-          "lon": 8.207,
-          "elevation_m": 800,
-          "snow_probability": 0.29,
-          "expected_snow_cm": 1.2,
-          "snow_range_cm": [
-            0.0,
-            3.8
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.08,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.02,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.14,
-              "cm": 0.4
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.14,
-              "cm": 0.7
-            }
-          ]
-        },
-        {
-          "name": "Hemsedal",
-          "country": "Norway",
-          "lat": 60.862,
-          "lon": 8.394,
-          "elevation_m": 659,
-          "snow_probability": 0.16,
-          "expected_snow_cm": 1.0,
-          "snow_range_cm": [
-            0.0,
-            4.1
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.02,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.02,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.04,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.14,
-              "cm": 0.8
-            }
-          ]
-        },
-        {
-          "name": "Ruka",
-          "country": "Finland",
-          "lat": 66.165,
-          "lon": 29.151,
-          "elevation_m": 200,
-          "snow_probability": 0.1,
-          "expected_snow_cm": 0.2,
-          "snow_range_cm": [
-            0.0,
-            0.0
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.1,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.02,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.02,
-              "cm": 0.1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "dolomites",
-      "name": "Dolomites",
-      "avg_snow_probability": 0.18,
-      "resorts_with_snow": 0,
-      "total_resorts": 1,
-      "best_resort": {
-        "name": "Cortina d'Ampezzo",
-        "expected_snow_cm": 0.6
-      },
-      "resorts": [
-        {
-          "name": "Cortina d'Ampezzo",
-          "country": "Italy",
-          "lat": 46.537,
-          "lon": 12.135,
-          "elevation_m": 1224,
-          "snow_probability": 0.18,
-          "expected_snow_cm": 0.6,
-          "snow_range_cm": [
-            0.0,
-            2.3
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.04,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.08,
-              "cm": 0.1
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.04,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.1,
-              "cm": 0.4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sierra_nevada",
-      "name": "Sierra Nevada",
-      "avg_snow_probability": 0.07,
-      "resorts_with_snow": 0,
-      "total_resorts": 5,
-      "best_resort": {
-        "name": "Palisqualpine",
-        "expected_snow_cm": 0.5
-      },
-      "resorts": [
-        {
-          "name": "Palisqualpine",
-          "country": "United States",
-          "lat": 39.197,
-          "lon": -120.235,
-          "elevation_m": 1890,
-          "snow_probability": 0.29,
-          "expected_snow_cm": 0.5,
-          "snow_range_cm": [
-            0.0,
-            1.5
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.29,
-              "cm": 0.5
-            },
-            {
-              "date": "2026-12-12",
               "prob": 0.0,
               "cm": 0.0
             },
@@ -4003,106 +4003,6 @@
               "date": "2026-12-14",
               "prob": 0.0,
               "cm": 0.0
-            }
-          ]
-        },
-        {
-          "name": "Mammoth Mountain",
-          "country": "United States",
-          "lat": 37.631,
-          "lon": -119.032,
-          "elevation_m": 2424,
-          "snow_probability": 0.02,
-          "expected_snow_cm": 0.2,
-          "snow_range_cm": [
-            0.0,
-            0.0
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.02,
-              "cm": 0.2
-            }
-          ]
-        },
-        {
-          "name": "Heavenly",
-          "country": "United States",
-          "lat": 38.935,
-          "lon": -119.94,
-          "elevation_m": 1995,
-          "snow_probability": 0.02,
-          "expected_snow_cm": 0.1,
-          "snow_range_cm": [
-            0.0,
-            0.0
-          ],
-          "daily_forecast": [
-            {
-              "date": "2026-12-08",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-09",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-10",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-11",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-12",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-13",
-              "prob": 0.0,
-              "cm": 0.0
-            },
-            {
-              "date": "2026-12-14",
-              "prob": 0.02,
-              "cm": 0.1
             }
           ]
         },
@@ -4112,8 +4012,8 @@
           "lat": 39.274,
           "lon": -120.121,
           "elevation_m": 1929,
-          "snow_probability": 0.02,
-          "expected_snow_cm": 0.0,
+          "snow_probability": 0.04,
+          "expected_snow_cm": 0.1,
           "snow_range_cm": [
             0.0,
             0.0
@@ -4136,12 +4036,12 @@
             },
             {
               "date": "2026-12-11",
-              "prob": 0.0,
-              "cm": 0.0
+              "prob": 0.04,
+              "cm": 0.1
             },
             {
               "date": "2026-12-12",
-              "prob": 0.02,
+              "prob": 0.0,
               "cm": 0.0
             },
             {
@@ -4162,6 +4062,106 @@
           "lat": 38.685,
           "lon": -120.065,
           "elevation_m": 2377,
+          "snow_probability": 0.02,
+          "expected_snow_cm": 0.0,
+          "snow_range_cm": [
+            0.0,
+            0.0
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-08",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-09",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.02,
+              "cm": 0.0
+            }
+          ]
+        },
+        {
+          "name": "Mammoth Mountain",
+          "country": "United States",
+          "lat": 37.631,
+          "lon": -119.032,
+          "elevation_m": 2424,
+          "snow_probability": 0.0,
+          "expected_snow_cm": 0.0,
+          "snow_range_cm": [
+            0.0,
+            0.0
+          ],
+          "daily_forecast": [
+            {
+              "date": "2026-12-08",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-09",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-10",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-11",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-12",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-13",
+              "prob": 0.0,
+              "cm": 0.0
+            },
+            {
+              "date": "2026-12-14",
+              "prob": 0.0,
+              "cm": 0.0
+            }
+          ]
+        },
+        {
+          "name": "Heavenly",
+          "country": "United States",
+          "lat": 38.935,
+          "lon": -119.94,
+          "elevation_m": 1995,
           "snow_probability": 0.0,
           "expected_snow_cm": 0.0,
           "snow_range_cm": [
